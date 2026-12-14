@@ -1,60 +1,192 @@
+# Privacy Policy
 
-Privacy Policy
-Tamil Christian Repository built the CSI Geethangalum keerthanigalum app as a Free app. This SERVICE is provided by Tamil Christian Repository at no cost and is intended for use as is.
+## CSI Christian Songs Lyrics
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+**Last Updated:** December 13, 2026  
+**Effective Date:** December 13, 2026
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+### 1. Introduction
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at CSI Geethangalum keerthanigalum unless otherwise defined in this Privacy Policy.
+CSI Christian Songs Lyrics ("App", "we", "our", or "us") provides Tamil Christian songs, hymn lyrics, Bible-related content, song collections, favourites, highlights, notes, and other worship-related features.
 
-Information Collection and Use
+We respect your privacy. This policy explains what information is stored on your device, what information may be transmitted to third-party services, and how those services are used.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to no personal information. The information that I request will be retained on your device and is not collected by me in any way.
+The App does not require user registration or an account.
 
-The app does use third-party services that may collect information used to identify you.
+### 2. Information Stored on Your Device
 
-Link to the privacy policy of third-party service providers used by the app
+The following information is stored locally on your device:
 
-Google Play Services
-Log Data
+- Favourites and bookmarked songs.
+- Personal notes.
+- Song and Bible highlights.
+- Search history and recently viewed songs.
+- App preferences, including theme and font settings.
+- Reminder preferences and other local settings.
+- Locally cached application content.
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+This information is stored using local device storage, including SQLite and device preferences.
 
-Cookies
+The App does not transmit these personal devotional records to our own external servers.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+Uninstalling the App or clearing its application data may remove locally stored information.
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+### 3. Third-Party Services
 
-Service Providers
+The iOS version uses the following Google services.
 
-I may employ third-party companies and individuals due to the following reasons:
+#### 3.1 Google Mobile Ads
 
-To facilitate our Service;
-To provide the Service on our behalf;
-To perform Service-related services; or
-To assist us in analyzing how our Service is used.
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+The App displays advertisements using Google Mobile Ads.
 
-Security
+The Google Mobile Ads SDK may collect or process information such as:
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+- IP address and approximate location information.
+- Device and advertising-related identifiers, where available.
+- Device and operating system information.
+- Advertising delivery and interaction information.
+- Information required for advertising measurement and fraud prevention.
 
-Links to Other Sites
+The App requests non-personalized advertisements by default through its ad request configuration.
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+Non-personalized ad requests may still transmit information to Google for advertising delivery, measurement, security, and related services.
 
-Children’s Privacy
+The App does not require users to create an account or provide their name, email address, or phone number to receive advertisements.
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
+Google handles information collected through its advertising services according to its own privacy policies.
 
-Changes to This Privacy Policy
+Google Privacy Policy:
+https://policies.google.com/privacy
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+Google Advertising Information:
+https://policies.google.com/technologies/ads
 
-This policy is effective as of 2022-05-05
+#### 3.2 Google User Messaging Platform (Consent)
 
-Contact Us
+The App integrates Google's User Messaging Platform (UMP) to request and manage advertising consent information.
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at pauleselvan16@gmail.com.
+The consent SDK communicates with Google to retrieve applicable consent information and determine whether advertising requests may be made.
+
+This communication may transmit technical and device-related information required by Google's consent service.
+
+For more information:
+https://developers.google.com/admob/flutter/privacy
+
+#### 3.3 Google Places
+
+The App contains functionality intended to help users discover nearby churches.
+
+However, the current iOS release does not include a Google Places API key. Therefore, this release does not transmit users' location coordinates or nearby-church search requests to Google Places.
+
+If this functionality is enabled in a future release, this policy will be updated to explain the associated location processing and third-party communication.
+
+### 4. Location Information
+
+The App contains location-related functionality for finding nearby churches.
+
+The App may request access to location while the user is using the relevant feature.
+
+The current iOS release does not include a Google Places API key and does not send precise location coordinates to Google Places.
+
+Google Mobile Ads may independently process IP address information, which can be used to estimate approximate location, according to Google's advertising services and privacy policies.
+
+The App does not continuously track the user's location.
+
+### 5. Analytics and Diagnostics
+
+The current iOS release does not integrate:
+
+- Firebase Analytics.
+- Firebase Crashlytics.
+- Google Analytics.
+- A separate third-party analytics or crash-reporting service.
+
+The App does not send its locally generated song searches, Bible searches, notes, favourites, or highlights to an analytics service.
+
+Ad-related events used by the App for local debugging are not submitted to a separate analytics platform.
+
+### 6. Information Sharing
+
+We do not sell users' personal information.
+
+The App communicates with Google Mobile Ads and Google's consent service to provide advertising and consent functionality.
+
+Google may process information under its own privacy policies and service terms.
+
+The App does not operate its own user-account database or transmit personal devotional content to our own servers.
+
+### 7. Tracking
+
+The App does not implement cross-app or cross-website tracking through Apple's App Tracking Transparency framework.
+
+The App does not request permission to access Apple's advertising identifier through the tracking authorization framework.
+
+Google's advertising SDK may process device and advertising information as described in Google's privacy documentation. Its processing is governed by Google's policies and applicable consent settings.
+
+### 8. Data Security
+
+The App uses local device storage for personal devotional information.
+
+External communications used by integrated services use HTTPS where supported.
+
+Users should maintain appropriate security protections on their devices.
+
+No method of electronic storage or internet transmission can be guaranteed to be completely secure.
+
+### 9. Children's Privacy
+
+The App provides Christian worship and hymn content intended for a general audience, including families.
+
+The App does not require children to create accounts or submit personal contact information.
+
+Advertising services are provided by Google and may be subject to their own child-directed content and privacy settings. Advertising configuration should be maintained in accordance with the App's intended audience and applicable requirements.
+
+### 10. Data Retention and Deletion
+
+Locally stored information, including notes, favourites, highlights, and preferences, remains on the device until the user deletes it or removes the App.
+
+Information processed by Google through its advertising and consent services is retained according to Google's applicable policies and retention practices.
+
+We do not maintain a separate server-side database of users' personal devotional content.
+
+### 11. Your Privacy Choices
+
+You can:
+
+- Remove locally stored App information through the device's application settings.
+- Uninstall the App to remove its locally stored application data.
+- Manage available advertising privacy choices through the consent options presented by the App.
+- Review Google's advertising privacy settings and privacy policy.
+
+### 12. Changes to This Privacy Policy
+
+We may update this Privacy Policy when the App's functionality, third-party services, or data practices change.
+
+Updates will be published with a revised Last Updated date.
+
+Users should review this page periodically.
+
+### 13. Contact Us
+
+For privacy-related questions or concerns, contact:
+
+**Developer:** CSI Christian Songs Lyrics
+
+**Privacy Contact Email:** pauleselvan16@gmail.com
+
+**Website:** www.tamilchristianrepository.in
+
+### 14. Summary
+
+- No user registration or account is required.
+- Notes, favourites, highlights, and search history are stored locally.
+- Google Mobile Ads is used to display advertisements.
+- Google UMP is used for advertising consent management.
+- Firebase Analytics and Crashlytics are not integrated into the current iOS release.
+- Google Places API is not configured in the current iOS release.
+- The App does not implement cross-app tracking through Apple's App Tracking Transparency framework.
+- Personal devotional content is not uploaded to our own servers.
+
+---
+
+This Privacy Policy describes the current iOS release configuration. It should be revised if future versions introduce additional data collection, analytics, location-based services, or third-party integrations.
